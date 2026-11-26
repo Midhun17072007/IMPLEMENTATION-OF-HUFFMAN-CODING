@@ -1,6 +1,6 @@
 # Huffman-Coding
-# NAME : AHALYA S
-# REG NO : 212223230006
+# NAME : MIDHUN S
+# REG NO : 212224230158
 ## Aim
 To implement Huffman coding to compress the data using Python.
 
@@ -33,7 +33,7 @@ Print the characters and its huffmancode
 ## Program:
 ``` Python
 # Get the input String
-string ="AHALYA"
+string ="MIDHUN S"
 
 # Create tree nodes
 class NodeTree(object):
@@ -86,7 +86,8 @@ for (char, frequency) in freq:
 
 ### Print the characters and its huffmancode
 
-<img width="379" height="161" alt="image" src="https://github.com/user-attachments/assets/3f4dc65e-6d41-4598-b05c-5dacf06a420d" />
+<img width="270" height="207" alt="image" src="https://github.com/user-attachments/assets/c6224acd-0d94-49f2-a83d-e1db87a6e8fe" />
+
 
 
 
